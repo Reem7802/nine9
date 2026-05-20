@@ -1,0 +1,1201 @@
+text,intent_label
+أوقفوا بطاقتي بسرعة,lost_card
+نسيت بطاقتي البنكية بالمجمع وما رجعت لقيتها,lost_card
+وصلني كود تحقق مدري وأنا ما طلبته,suspicious_activity
+الماكينة مو صرف لي,atm_issue
+خايف الحساب اتاختر من أحد,suspicious_activity
+البطاقة مفقودة,lost_card
+البطاقة معلقة,card_not_working
+الصراف وقف بالنص,atm_issue
+البطاقة مو موجودة معي,lost_card
+الحساب محجوب,account_blocked
+أبي أسترجع الخصم المكرر,duplicate_transaction
+كل ما أمرر البطاقة يرفض,card_not_working
+اسمع وشلون ينسحب مدري مرتين على نفس الطلب,duplicate_transaction
+حولت إيجار البيت غلط,wrong_transfer
+يا جماعة الفلوس راحت يعني لحساب غلط,wrong_transfer
+الصراف ما يشتغل مدري صح,atm_issue
+يا جماعة في عمليات شراء ترى أونلاين ما سويتها,fraud
+يا جماعة الصراف مطلع خطأ,atm_issue
+في دخول غريب على حسابي,suspicious_activity
+فيه تكرار بالخصم,duplicate_transaction
+كيف مدري أرجع التحويل اللي بعثته غلط؟,wrong_transfer
+البطاقة ما تشتغل أونلاين,card_not_working
+وصلني رمز تحقق غلط,suspicious_activity
+نزل من الحساب ضعف المبلغ المطلوب,duplicate_transaction
+جاني إشعار من ترى جهاز مو جهازي,suspicious_activity
+يا جماعة البطاقة منتهية,card_not_working
+مدري بس سكروا الحساب ومدري ليه,account_blocked
+مو يقرا البطاقة الجهاز,card_not_working
+في عملية طالعة مدري ببطاقتي مو أنا اللي مسويها,fraud
+حسابي مجمد,account_blocked
+وشلون تنخصم فلوس بدون ما يجيني رمز تحقق,fraud
+ابغى ترى أفك تجميد الحساب,account_blocked
+ترى سقطت مني مدري البطاقة بالشارع,lost_card
+حولت إيجار البيت غلط,wrong_transfer
+أحد استخدم بطاقتي بدون إذني,fraud
+كل والله ما استخدمت البطاقة ترفض,card_not_working
+بطاقتي البنكية يعني مو موجودة معي,lost_card
+أبغى أقول ما أقدر أدخل على الحساب,account_blocked
+محتاج أجمد البطاقة الحين,lost_card
+في تحويلات طالعة من حسابي بدون علمي,fraud
+الصراف سحب بطاقتي,atm_issue
+أبي صراحة أسترجع الخصم المكرر,duplicate_transaction
+تكفون جاني إشعار من مدري جهاز مو جهازي,suspicious_activity
+وقف الدفع من البطاقة فجأة,card_not_working
+دفعت مرة وانحسبت مرتين,duplicate_transaction
+الصراف صرف لي مدري أقل من اللي طلبته,atm_issue
+حاس إن حسابي مهكر,suspicious_activity
+أبغى أقول ابغى أسترجع الخصم المكرر,duplicate_transaction
+انخصم علي مرتين,duplicate_transaction
+البطاقة مب تشتغل يعني أونلاين,card_not_working
+التحويل راح لشخص ثاني بالغلط,wrong_transfer
+أبغى أقول حولت المبلغ بالخطأ,wrong_transfer
+لو سمحت الماكينة مو طلع الفلوس,atm_issue
+مدري بس حولت إيجار البيت غلط,wrong_transfer
+مدري والله كيف حولت للحساب الغلط,wrong_transfer
+الله يعافيك طلع خصمين لنفس العملية,duplicate_transaction
+كل مب أمرر البطاقة يرفض,card_not_working
+الجهاز خصم بدون ما يصرف,atm_issue
+تكفون خصموا ضعف المبلغ,duplicate_transaction
+التحويل راح لشخص ثاني,wrong_transfer
+الماكينه ما صرف لي,atm_issue
+ما يمديني أستخدم البطاقة,card_not_working
+ممكن مو قادر أدخل الحساب,account_blocked
+تكفون فيه جهاز غريب داخل على حسابي,suspicious_activity
+فيه جهاز مشبوه صراحة داخل على حسابي البنكي,suspicious_activity
+مدري وش ياخي هالنشاط الغريب بحسابي البنكي,suspicious_activity
+أحد داخل على حسابي البنكي ويسحب,fraud
+اسمع ليش طلع خصم مرتين,duplicate_transaction
+الصراف الآلي أكل البطاقة,atm_issue
+في تحويل خاطئ ياخي بحسابي,wrong_transfer
+أحد ساحب من حسابي البنكي وأنا حتى ما استخدمت البطاقة,fraud
+في دخول من جهاز مو جهازي,suspicious_activity
+الصراف خصم علي بالغلط,atm_issue
+وصلني رمز تحقق بالغلط,suspicious_activity
+تكفون حاس إن الحساب ترى مهكر,suspicious_activity
+الصراف أكل البطاقة,atm_issue
+في شي مو طبيعي بحسابي البنكي,suspicious_activity
+وشلون ينسحب مرتين على نفس الطلب,duplicate_transaction
+ترى ما يقرأ البطاقة ترى الجهاز,card_not_working
+في ياخي خطأ بالخصم عندكم,duplicate_transaction
+فيه شي مو طبيعي بالحساب,fraud
+طلبت سحب ومب عطاني شي,atm_issue
+أحتاج أوقف بطاقتي مؤقت,lost_card
+فجأة وقف الحساب بدون سبب,account_blocked
+طلبت سحب ومب عطاني شي,atm_issue
+يا جماعة بطاقتي اختفت فجأة,lost_card
+تكفون مبكينة الصراف خربانة,atm_issue
+ضيعت بطاقتي البنكية البنكية,lost_card
+وصلني رمز تحقق بالغلط,suspicious_activity
+الماكينة خصم مدري علي غلط,atm_issue
+البطاقة مو معي ومدري وين راحت,lost_card
+محتاج أجمد ياخي البطاقة الحين,lost_card
+كيف يعني أرجع تحويل غلط,wrong_transfer
+وشلون تنخصم فلوس بدون ما يجيني رمز تحقق,fraud
+الجهاز علق وبعدها والله خصم مرتين,duplicate_transaction
+أحتاج أوقف تحويل سويته,wrong_transfer
+مدري بس أحد دخل التطبيق صراحة بحسابي البنكي,suspicious_activity
+ما أقدر أدفع بالبطاقة,card_not_working
+ما أقدر أدخل حسابي,account_blocked
+أرسلت المبلغ للشخص الخطأ,wrong_transfer
+جاني رمز تحقق وأنا مو سويت شي,suspicious_activity
+الجهاز علق وبعدها خصم مرتين,duplicate_transaction
+أحد دخل مدري التطبيق بحسابي,suspicious_activity
+البطاقة مفقودة,lost_card
+ابغى أسترجع الخصم المكرر,duplicate_transaction
+سرقوا شنطتي ومعها البطاقة,lost_card
+مدري بس في مبالغ قاعدة تنسحب من حسابي شوي شوي,fraud
+ممكن أحد غير بيانات ترى الحساب,suspicious_activity
+ممكن مو يقرأ البطاقة صراحة الجهاز,card_not_working
+حسابي البنكي واضح فيه شي غلط في سحوبات غريبة,fraud
+الحساب اتقفل بدون سبب,account_blocked
+فيه جهاز مو طبيعي داخل على حسابي,suspicious_activity
+ما يمديني أحول ولا أسحب,account_blocked
+وصلني كود تحقق وأنا ما طلبته,suspicious_activity
+ابي أفتح الحساب بسرعة,account_blocked
+راح من حسابي البنكي مبلغ وأنا مو سويت شي,fraud
+أبي أفتح الحساب بسرعة,account_blocked
+ممكن عكست رقم ترى الحساب بالتحويل,wrong_transfer
+حولت بالغلط لشخص مو أعرفه,wrong_transfer
+ممكن بطاقتي مو موجودة معي,lost_card
+مدري وش هالمعاملة اللي طالعة بحسابي,fraud
+الماكينة وقف بالنص,atm_issue
+مو تشتغل بطاقتي برا السعودية,card_not_working
+مدري وش هالمعاملة اللي طالعة بحسابي البنكي,fraud
+الحساب ما يشتغل,account_blocked
+بطاقتي مو معي ومدري وين راحت,lost_card
+مدري وش هالنشاط الغريب بحسابي,suspicious_activity
+أبي أوقف البطاقة الحين,lost_card
+ممكن البطاقة ما تشتغل أونلاين,card_not_working
+ترى الماكينة الآلي علق على العملية,atm_issue
+انقفل حسابي البنكي وما أعرف السبب,account_blocked
+ليش حسابي ترى البنكي محظور,account_blocked
+فيه أحد داخل الحساب ويسحب,fraud
+في مبالغ قاعدة تنسحب من حسابي شوي شوي,fraud
+الله يعافيك الماكينة رفض يرجع البطاقة,atm_issue
+يا جماعة البطاقة مو شغالة,card_not_working
+حولت إيجار البيت غلط,wrong_transfer
+البطاقة زبت داخل الماكينة وما طلعت,atm_issue
+فيه خصمين على نفس الشغلة,duplicate_transaction
+مدري صراحة وش هالمعاملة اللي طالعة بحسابي البنكي,fraud
+لو سمحت طلع خصمين لنفس ياخي العملية,duplicate_transaction
+التحويل ترى راح لشخص ثاني بالغلط,wrong_transfer
+لو سمحت خايف حسابي صراحة اتاختر من أحد,suspicious_activity
+اسمع الماكينة رفض ترى يرجع البطاقة,atm_issue
+الحساب مو يشتغل,account_blocked
+مدري وش هالمعاملة اللي طالعة بحسابي,fraud
+ممكن وش هالخصم اللي مدري طلع فجأة بحسابي؟,fraud
+ياخي وشلون تنخصم فلوس بدون ما يجيني رمز تحقق,fraud
+طلعت عمليات شراء من النت وأنا ما سويتها,fraud
+ما يخليني أدخل التطبيق,account_blocked
+الفلوس راحت لواحد غلط,wrong_transfer
+وش هالخصم اللي ياخي طلع فجأه بالحساب؟,fraud
+في عملية بالبطاقة وأنا مو اللي سواها,fraud
+في ياخي تحويل خاطئ بحسابي,wrong_transfer
+تكفون أحتاج أوقف بطاقتي البنكية مؤقت,lost_card
+الماكينة علقت,atm_issue
+حولت بالغلط لشخص ما أعرفه,wrong_transfer
+الفلوس راحت لواحد غلط,wrong_transfer
+جاني إشعار شراء وأنا أصلًا نايم,fraud
+ليش حسابي محظور,account_blocked
+سقطت مني البطاقه بالشارع,lost_card
+الصراف الآلي فيه مشكلة,atm_issue
+ترى أحد ترى طلب تغيير الرقم السري,suspicious_activity
+اسمع وش سبب إيقاف الحساب,account_blocked
+الماكينة أكل البطاقة,atm_issue
+الصراف وقف وسط العملية,atm_issue
+راح من حسابي البنكي مبلغ وأنا ما سويت شي,fraud
+حولت على آيبان غلط,wrong_transfer
+يا جماعة الشريحة مو صراحة شغالة بالبطاقة,card_not_working
+في شي مو طبيعي بحسابي البنكي,suspicious_activity
+لو سمحت في مبالغ قاعدة تنسحب من حسابي شوي شوي,fraud
+اسمع مو قادر أوصل لحسابي,account_blocked
+أبغى أقول طلبت سحب وما عطاني شي,atm_issue
+في مبالغ قاعدة تنسحب من الحساب شوي شوي,fraud
+الحساب محجوب,account_blocked
+سرقوا شنطتي ومعها البطاقه,lost_card
+الله يعافيك طلع نفس الخصم مرتين,duplicate_transaction
+فيه محاولات يعني غير مصرح فيها على الحساب,suspicious_activity
+أحد يحاول يفتح حسابي,suspicious_activity
+ابغى ألحق تحويل سويته قبل مب يوصل,wrong_transfer
+مدري ترى وين حطيت البطاقة,lost_card
+ترى انسرقت فلوس ترى من حسابي بدون سبب,fraud
+ممكن مدري كيف حولت ترى للحساب الغلط,wrong_transfer
+الله يعافيك مدري وش هالمعاملة اللي طالعة بالحساب,fraud
+تكفون في تحويل مدري خاطئ بحسابي,wrong_transfer
+مدري بس حسابي البنكي واضح فيه شي غلط في سحوبات غريبة,fraud
+حسابي انقفل بعد محاولات دخول,account_blocked
+وصلني تنبيه دخول وأنا مب سجلت,suspicious_activity
+سقطت مني البطاقة بالشارع,lost_card
+بطاقتي مو موجودة مدري معي,lost_card
+يا جماعة دفعت مرة والله وانحسبت مرتين,duplicate_transaction
+أوقفوا بطاقتي بسرعة,lost_card
+لو سمحت البطاقة طاحت ترى مني بالشارع,lost_card
+سقطت مني البطاقة والله بالشارع,lost_card
+في نشاط غريب ترى بحسابي البنكي,suspicious_activity
+وصلني يعني تنبيه دخول وأنا ما سجلت,suspicious_activity
+طلبت سحب وما عطاني شي,atm_issue
+مدري بس وصلني كود تحقق وأنا ما طلبته,suspicious_activity
+البطاقة ضايعة ومو مطمن يستخدمها أحد,lost_card
+ترى حولت إيجار البيت غلط,wrong_transfer
+جاني رمز تحقق وأنا ما سويت شي,suspicious_activity
+البطاقة منتهية,card_not_working
+الصراف الآلي خصم علي بالغلط,atm_issue
+فيه محاولات غير مصرح فيها على حسابي,suspicious_activity
+مدري وش والله هالمعاملة اللي طالعة بالحساب,fraud
+سويت ترى العملية مرة وحده بس,duplicate_transaction
+انسحب مني مرتين على نفس العملية,duplicate_transaction
+ابغى بطاقة ترى بدل التالفة,card_not_working
+طلبت سحب مدري وما عطاني شي,atm_issue
+تكفون سكروا بطاقتي البنكية,lost_card
+لو سمحت مدري وش هالمعاملة اللي طالعة بالحساب,fraud
+جاني إشعار من جهاز مو جهازي,suspicious_activity
+وقف الدفع من البطاقة فجأة,card_not_working
+البطاقة تترفض بكل والله مكان,card_not_working
+الحساب اتقفل بدون سبب,account_blocked
+طلع خصم من دولة ثانية وأنا مو سافرت,fraud
+أرسلت المبلغ للشخص الخطأ,wrong_transfer
+نزل من حسابي ضعف المبلغ المطلوب,duplicate_transaction
+انخصمت مني مبالغ ما أعرف عنها شي,fraud
+أحد سرق شنطتي والبطاقة فيها,lost_card
+أبغى أقول حسابي انقفل بعد محاولات دخول,account_blocked
+الصراف ما طلع الفلوس,atm_issue
+البطاقة فيها مشكلة وما تمشي,card_not_working
+لو سمحت الماكينة الآلي علق على العملية,atm_issue
+ليش حسابي محظور,account_blocked
+ترى ما طلع الكاش بس انخصم,atm_issue
+طلع خصمين لنفس العملية,duplicate_transaction
+الحساب يقول موقوف وأنا ما أعرف ليش,account_blocked
+انخصمت الفاتورة مرتين,duplicate_transaction
+بطاقتي اختفت فجأة,lost_card
+لو سمحت طلع عندي شراء والله غريب في كشف الحساب,fraud
+ترى طلبت سحب ومو عطاني شي,atm_issue
+مدري وش هالمعاملة اللي طالعة بالحساب,fraud
+ما أقدر أحول ولا أسحب,account_blocked
+مو قادر أدخل الحساب,account_blocked
+أحد طلب تغيير الرقم السري,suspicious_activity
+رصيدي ينزل مدري شوي شوي وأنا مو سويت شي,fraud
+كل مب استخدمت البطاقة ترفض,card_not_working
+ما لقيت البطاقة بعد السوق,lost_card
+في دخول مشبوه على الحساب,suspicious_activity
+مو قادر استخدم حسابي البنكي,account_blocked
+ممكن أحد دخل التطبيق بحسابي البنكي,suspicious_activity
+الحساب مقفل,account_blocked
+كل ما أمرر البطاقة يرفضها الجهاز,card_not_working
+ما يمديني أستخدم البطاقة,card_not_working
+ماكينة الصراف خربانة,atm_issue
+ياخي أبي مدري ألغي البطاقة لأنها اختفت,lost_card
+ما لقيت بطاقتي بمحفظتي,lost_card
+البطاقة ترفض العمليات,card_not_working
+الماكينة خربانة وخصمت مرتين,duplicate_transaction
+الجهاز والله علق وبعدها خصم مرتين,duplicate_transaction
+انخصم من مدري الحساب وأنا ما شريت شي,fraud
+الماكينة مطلع خطأ,atm_issue
+يا جماعة بطاقتي البنكية مو معي ومدري وين راحت,lost_card
+يا جماعة وقف الدفع من البطاقة فجأة,card_not_working
+ضيعت بطاقتي البنكية البنكية,lost_card
+ما تشتغل بطاقتي البنكية برا السعودية,card_not_working
+ابغى أسترجع ياخي الخصم المكرر,duplicate_transaction
+فيه محاولات غير مصرح فيها على حسابي,suspicious_activity
+اسمع أرسلت المبلغ للشخص الخطأ,wrong_transfer
+تكفون سكروا بطاقتي,lost_card
+محتاج أوقف بطاقتي مؤقت,lost_card
+جاني خصمين على نفس الشراء,duplicate_transaction
+ما يمديني أستخدم البطاقة,card_not_working
+جاني إشعار من جهاز مو جهازي,suspicious_activity
+سقطت مني البطاقة بالشارع,lost_card
+الماكينة خصم علي بالغلط,atm_issue
+ياخي وش سبب إيقاف يعني الحساب,account_blocked
+الصراف وقف بالنص,atm_issue
+أسكروا بطاقتي بسرعة,lost_card
+العملية تكررت بالحساب,duplicate_transaction
+تكفون الفلوس راحت لواحد غلط,wrong_transfer
+أحتاج مدري أوقف تحويل سويته,wrong_transfer
+ياخي حولت على آيبان غلط,wrong_transfer
+أحتاج أوقف البطاقة مؤقت,lost_card
+اسمع انسحبت الفاتورة مرتين,duplicate_transaction
+البطاقة ما تشتغل أونلاين,card_not_working
+وقفوا حسابي مدري البنكي ومدري ليه,account_blocked
+بطاقتي مو راضية تشتغل,card_not_working
+الماكينة مطلع خطأ,atm_issue
+وصلني رمز تحقق غلط,suspicious_activity
+تكفون أبي أسترجع التحويل,wrong_transfer
+لو سمحت التحويل راح لشخص ثاني,wrong_transfer
+انخصم المبلغ والصراف ما صرف,atm_issue
+وشلون ينسحب مرتين على نفس الطلب,duplicate_transaction
+ياخي ما لقيت والله البطاقة بعد السوق,lost_card
+وصلني تنبيه دخول يعني وأنا مب سجلت,suspicious_activity
+طلع عندي شراء غريب في كشف الحساب,fraud
+انقفل حسابي ومب أعرف السبب,account_blocked
+أبغى أقول البطاقة مب تقبل الدفع,card_not_working
+لو سمحت طلع لي الحساب موقوف,account_blocked
+حولت مدري على ايبان غلط,wrong_transfer
+رصيدي ينزل شوي شوي وأنا مب سويت شي,fraud
+حولت على آيبان غلط,wrong_transfer
+أحد طلب تغيير يعني الرقم السري,suspicious_activity
+أرسلت المبلغ للشخص الخطأ,wrong_transfer
+البطاقة طاحت مني بالشارع,lost_card
+دفعت والله مرة بس انخصم مرتين,duplicate_transaction
+جاني خصمين على نفس الشراء,duplicate_transaction
+كتبت رقم الحساب غلط وراح التحويل,wrong_transfer
+عكست الأرقام صراحة في رقم الحساب وحولت غلط,wrong_transfer
+نزل المبلغ والله والصراف مب صرف,atm_issue
+أحد دخل التطبيق بحسابي,suspicious_activity
+اسمع الصراف الآلي أكل البطاقة,atm_issue
+حسابي مدري عنده تصرفات مو طبيعية,suspicious_activity
+مو قادر استخدم حسابي,account_blocked
+الصراف وقف ياخي وسط العملية,atm_issue
+جاني إشعار شراء وأنا أصلًا نايم,fraud
+البطاقة خربانة,card_not_working
+ابغى ألغي البطاقة مدري لأنها راحت,lost_card
+أشوف نفس العملية مكررة في كشف الحساب,duplicate_transaction
+وش هالخصم اللي طلع فجأة بحسابي البنكي؟,fraud
+أبغى أقول انسحبت مني مبالغ مو اعرف عنها شي,fraud
+مب لقيت بطاقتي,lost_card
+ابي أسترجع الخصم المكرر,duplicate_transaction
+مدري وش هالمعاملة مدري اللي طالعة بحسابي,fraud
+ياخي في ترى نشاط غريب بحسابي,suspicious_activity
+حولت على ترى آيبان غلط,wrong_transfer
+فيه شي مو طبيعي بحسابي,fraud
+الحساب مو راضي ياخي يفتح,account_blocked
+بطاقتي مو موجودة معي,lost_card
+وصلني رمز تحقق بالغلط,suspicious_activity
+فجأة مو لقيت بطاقتي البنكية,lost_card
+طلع ياخي خصم من دولة ثانية وأنا ما سافرت,fraud
+طلع مدري خصم بالحساب مب عندي تفسير له,fraud
+ضيعت بطاقتي البنكيه,lost_card
+الحساب محجوب,account_blocked
+حولت لشخص غلط,wrong_transfer
+في تحويلات طالعة من حسابي بدون علمي,fraud
+عكست رقم الحساب بالتحويل,wrong_transfer
+فيه شي مو مدري طبيعي بحسابي,fraud
+حولت المبلغ بالخطأ,wrong_transfer
+في عملية طالعة ببطاقتي مو أنا اللي مسويها,fraud
+تكفون ضاعت بطاقتي بالمجمع,lost_card
+أحد دخل التطبيق بحسابي,suspicious_activity
+ياخي الحساب مقفل وأنا مسافر,account_blocked
+مب أقدر أدفع والله بالبطاقة,card_not_working
+محفظتي انسرقت والله وفيها البطاقة,lost_card
+طلع خصم بالحساب والله مب عندي تفسير له,fraud
+مب أقدر أحول ولا أسحب,account_blocked
+مو قادر استخدم حسابي,account_blocked
+ممكن التحويل ترى راح لشخص ثاني,wrong_transfer
+بطاقتي مو موجودة معي,lost_card
+الموكينة يعني خربانة وخصمت مرتين,duplicate_transaction
+تكفون الصراف الآلي وقف وسط العملية,atm_issue
+محفظتي انسرقت وفيها صراحة بطاقتي,lost_card
+الصراف مدري مب يشتغل صح,atm_issue
+أجمدوا بطاقتي البنكية مدري بسرعة,lost_card
+ياخي ليش حسابي محظور,account_blocked
+ما مدري يخليني أدخل التطبيق,account_blocked
+طلع خصمين لنفس العملية,duplicate_transaction
+الحساب مو ياخي راضي يفتح,account_blocked
+الصراف صراحة الآلي خصم علي بالغلط,atm_issue
+أبغى أقول أحد غير مدري بيانات الحساب,suspicious_activity
+وشلون تنخصم فلوس بدون ما يجيني رمز تحقق,fraud
+في صراحة شي مو طبيعي بحسابي البنكي,suspicious_activity
+بطاقتي اختفت فجأة,lost_card
+البطاقة ما تشتغل أونلاين,card_not_working
+الحساب موقوف وما أقدر أستخدمه,account_blocked
+ما طلع الكاش مدري بس انخصم,atm_issue
+البطاقة مب تشتغل أونلاين,card_not_working
+جاني ترى رمز تحقق وأنا مب سويت شي,suspicious_activity
+الصراف مطلع خطأ,atm_issue
+ما لقيت البطاقة بعد السوق,lost_card
+انخصم من الحساب وأنا ما شريت شي,fraud
+حولت المبلغ بالخطأ,wrong_transfer
+الصراف مب صرف لي,atm_issue
+الصراف أكل البطاقة,atm_issue
+الصراف صراحة الآلي الآلي فيه مشكلة,atm_issue
+لو سمحت مو طلع الكاش بس انسحب,atm_issue
+مو أقدر أحول ولا أسحب,account_blocked
+مو قادر أحول ولا أسحب,account_blocked
+الماكينة ما اشتغل معي,atm_issue
+في عملية والله ببطاقتي وأنا مو اللي سواها,fraud
+ترى في مدري خصم مشبوه مدريه,fraud
+وش مشكلة البطاقة,card_not_working
+كل ما استخدمت البطاقة ترفض,card_not_working
+مدري بس حولت الفلوس بالغلط,wrong_transfer
+وقف الدفع من البطاقة فجأة,card_not_working
+الجهاز خصم بدون صراحة مب يصرف,atm_issue
+المبكينة خربانة وخصمت مرتين,duplicate_transaction
+البطاقة طاحت مني بالشارع,lost_card
+ما أقدر أحول ولا أسحب,account_blocked
+ممكن الصراف رفض ياخي يرجع البطاقة,atm_issue
+الشريحة فيها مشكلة بالبطاقة,card_not_working
+البطاقة مو تشتغل أونلاين,card_not_working
+أحد يعني يحاول يدخل الحساب,suspicious_activity
+انخصم من حسابي وأنا ما شريت شي,fraud
+ممكن التحويل راح لشخص صراحة ثاني,wrong_transfer
+أحد استخدم يعني بطاقتي البنكيه بدون إذني,fraud
+الصراف الآلي وقف وسط العمليه,atm_issue
+بطاقتي البنكية انستخدمت ياخي بمكان مو أنا فيه,fraud
+انخصمت مني مبالغ مب أعرف عنها شي,fraud
+أبغى أقول البطاقة مو تشتغل عند الدفع,card_not_working
+انخصمت الفاتورة مرتين,duplicate_transaction
+في تحويلات طالعة من حسابي البنكي بدون علمي,fraud
+سحبت ومب نزل الكاش,atm_issue
+حسابي انقفل بعد محاولات دخول,account_blocked
+ممكن الصراف خصم علي بالغلط,atm_issue
+انخصمت مني مبالغ ما أعرف عنها شي,fraud
+ما لقيت البطاقة بعد السوق,lost_card
+الحساب يقول موقوف ياخي وأنا ما أعرف ليش,account_blocked
+أحد استخدم بطاقتي بدون إذني,fraud
+الجهاز والله وقف وبعدين نزل المبلغ مرتين,duplicate_transaction
+الحساب مقفل وانا مسافر,account_blocked
+ليش حسابي البنكي محظور,account_blocked
+أحد طلب تغيير الرقم السري,suspicious_activity
+ابغى ألحق التحويل قبل يوصل,wrong_transfer
+مدري بس في صراحة خطأ بالخصم عندكم,duplicate_transaction
+في دخول غريب على حسابي البنكي,suspicious_activity
+سقطت مني البطاقة بالشارع,lost_card
+انسحب المبلغ يعني مرتين بالغلط,duplicate_transaction
+اسمع كيف أرجع تحويل غلط,wrong_transfer
+الموكينة فيها مشكلة صراحة وخصمت مرتين,duplicate_transaction
+طلع نفس الخصم مدري مرتين,duplicate_transaction
+أبغى أقول ضغطت تحويل غلط,wrong_transfer
+سويت العملية مرة ياخي وحده بس,duplicate_transaction
+مدري بس الصراف خربان,atm_issue
+مدري بس التحويل راح يعني لشخص ثاني,wrong_transfer
+مدري بس سرقوا شنطتي ومعها البطاقة,lost_card
+الصراف رفض يرجع والله البطاقة,atm_issue
+ابغى بطاقة بدل التالفة,card_not_working
+مدري بس الصراف الالي ترى الآلي فيه مشكلة,atm_issue
+الشريحة خربانة بالبطاقة,card_not_working
+المبلغ انسحب مرتين من حسابي البنكي,duplicate_transaction
+استخدموا بطاقتي البنكية بمكان مو موجود فيه,fraud
+ما يقرأ البطاقة يعني الجهاز,card_not_working
+وش مشكلة البطاقة,card_not_working
+البطاقة طاحت مني بالشارع,lost_card
+البطاقة ترفض العمليات,card_not_working
+اسمع في عمليتين نفس بعض بالكشف,duplicate_transaction
+مدري بس فجأة وقف حسابي بدون سبب,account_blocked
+جاني إشعار شراء وأنا أصلًا نايم,fraud
+مدري بس الحساب توقف فجأة,account_blocked
+فيه شي مو طبيعي بالحساب,fraud
+أحد داخل على حسابي البنكي ويسحب,fraud
+مو قادر أوصل لحسابي,account_blocked
+التحويل انرسل غلط,wrong_transfer
+في ياخي دخول من جهاز مو جهازي,suspicious_activity
+ضاعت بطاقتي البنكية بالمجمع,lost_card
+ما أقدر أدفع بالبطاقة,card_not_working
+التحويل راح لشخص مدري ثاني,wrong_transfer
+تكفون وقفوا بطاقتي,lost_card
+مو يقرأ يعني البطاقة الجهاز,card_not_working
+وش سبب إيقاف والله الحساب,account_blocked
+ترى البطاقة مو مدري شغالة معي,card_not_working
+ياخي ابغى أسترجع التحويل,wrong_transfer
+أرسلت والله المبلغ للشخص الخطأ,wrong_transfer
+حسابي واضح فيه صراحة شي غلط في سحوبات غريبة,fraud
+أحد غير بيانات الحساب,suspicious_activity
+فيه جهاز مو طبيعي داخل على حسابي,suspicious_activity
+بطاقتي البنكية ياخي وقفت فجأة,card_not_working
+أبغى أقول في صراحة عملية ببطاقتي البنكية وأنا مو اللي سواها,fraud
+الصراف الآلي صراحة عطاني مبلغ ناقص,atm_issue
+بطاقتي اختفت فجأة,lost_card
+ممكن ضغطت تحويل بالغلط,wrong_transfer
+في مبالغ قاعدة تنسحب من حسابي شوي شوي,fraud
+ترى في دخول مشبوه على حسابي البنكي,suspicious_activity
+في شي يعني مو طبيعي بحسابي البنكي البنكي,suspicious_activity
+الصراف مدري رفض يرجع البطاقة,atm_issue
+اسمع الحساب ترى اتقفل بدون سبب,account_blocked
+خصموا ضعف المبلغ,duplicate_transaction
+في شي والله مو طبيعي بالحساب البنكي,suspicious_activity
+راح من ترى حسابي البنكي مبلغ وأنا ما سويت شي,fraud
+لو سمحت الحساب يقول موقوف وأنا مو أعرف ليش,account_blocked
+فيه جهاز غريب داخل على حسابي,suspicious_activity
+الصراف الآلي رفض يرجع البطاقة,atm_issue
+البطاقة البنكية ضاعت مني,lost_card
+ممكن أحد طلب ياخي تغيير الرقم السري,suspicious_activity
+أحتاج أفك تجميد الحساب,account_blocked
+الله يعافيك الصراف مطلع خطأ,atm_issue
+أحد يحاول يدخل الحساب,suspicious_activity
+مب أقدر أحول ولا أسحب,account_blocked
+انسرقت فلوس ياخي من حسابي بدون سبب,fraud
+ليش انخصم مرتين,duplicate_transaction
+أبي أسترجع الخصم المكرر,duplicate_transaction
+مب يمديني أستخدم البطاقة,card_not_working
+بطاقتي معلقة,card_not_working
+ما أقدر أدفع بالبطاقة,card_not_working
+لو سمحت مدري كيف حولت للحساب الغلط,wrong_transfer
+تكفون أحد يحاول يفتح ترى حسابي,suspicious_activity
+أرسلت المبلغ للشخص الخطأ,wrong_transfer
+أحد استخدم بطاقتي بدون إذني,fraud
+حولت المبلغ بالخطأ,wrong_transfer
+الشريحه فيها صراحة مشكلة بالبطاقة,card_not_working
+ممكن في عمليات شراء أونلاين ما سويتها,fraud
+لو سمحت مدري وش هالمعاملة اللي طالعة بحسابي,fraud
+البطاقة مو شغالة,card_not_working
+اسمع في خطأ بالخصم عندكم,duplicate_transaction
+الماكينة خربانة وخصمت مرتين,duplicate_transaction
+الحساب مو راضي والله يفتح,account_blocked
+في دخول من جهاز مو جهازي,suspicious_activity
+أحد ترى غير بيانات الحساب,suspicious_activity
+أبغى أقول طلعت عمليات شراء من النت وأنا ما سويتها,fraud
+في عملية طالعة ببطاقتي مو أنا اللي مسويها,fraud
+اسمع الحساب مو راضي يفتح,account_blocked
+الله يعافيك ضغطت تحويل بدون والله قصد,wrong_transfer
+يا جماعة ما طلع الكاش بس انخصم,atm_issue
+المبلغ انسحب مرتين من حسابي,duplicate_transaction
+أحد داخل على حسابي البنكي ويسحب,fraud
+ياخي أحد دخل يعني التطبيق بحسابي,suspicious_activity
+المبكينة صراحة خربانة وخصمت مرتين,duplicate_transaction
+مو أقدر أدخل على حسابي,account_blocked
+ممكن ما لقيت بطاقتي,lost_card
+يا جماعة وش سبب إيقاف الحساب,account_blocked
+ترى عكست رقم الحساب بالتحويل,wrong_transfer
+أبغى أقول البطاقة ترفض العمليات,card_not_working
+تكفون الحساب مو ياخي راضي يفتح,account_blocked
+الصراف سحب بطاقتي,atm_issue
+جاني إشعار شراء وأنا أصلًا نايم,fraud
+دفعت مرة والله وانحسبت مرتين,duplicate_transaction
+الماكينة وقف بالنص,atm_issue
+فيه محاولة دخول مشبوهة على حسابي,suspicious_activity
+التحويل راح لشخص ثاني,wrong_transfer
+يا جماعة الماكينة خربانة وخصمت ياخي مرتين,duplicate_transaction
+فيه ترى أحد يحاول يسجل دخول,suspicious_activity
+أبغى أقول كل ما استخدمت البطاقة ترفض,card_not_working
+طلع نفس الخصم مرتين,duplicate_transaction
+بطاقتي والله البنكية فيها مشكلة,card_not_working
+الحساب اتقفل بدون والله سبب,account_blocked
+جاني يعني إشعار من جهاز مو جهازي,suspicious_activity
+البطاقة طاحت مني بالشارع,lost_card
+بطاقتي مو معي ومدري وين راحت,lost_card
+الحساب واضح مدري فيه شي غلط في سحوبات مشبوهة,fraud
+مو قادر أوصل لحسابي,account_blocked
+في حوالات طالعة من الحساب وأنا ما دريت,fraud
+الحساب موقوف وما يمديني أستخدمه,account_blocked
+انسحب المبلغ مرتين بالغلط,duplicate_transaction
+الحساب مجمد,account_blocked
+حاس إن حسابي مدري البنكي مهكر,suspicious_activity
+الشريحة مو شغالة بالبطاقة,card_not_working
+البطاقة البنكية ضاعت مني,lost_card
+حولت لشخص غلط,wrong_transfer
+الحساب مقفل وأنا مسافر,account_blocked
+ترى ما طلع الكاش بس طلع خصم,atm_issue
+الجهاز خصم بدون ما يصرف,atm_issue
+الله يعافيك جاني إشعار من جهاز مو جهازي,suspicious_activity
+كل ما أمرر البطاقة يرفض,card_not_working
+ليش انخصم مرتين,duplicate_transaction
+انسحبت الفاتورة مرتين,duplicate_transaction
+جمدوا الحساب ومدري مدري ليه,account_blocked
+الشريحة خربانة بالبطاقة,card_not_working
+المبلغ انسحب مرتين من حسابي,duplicate_transaction
+يا جماعة مو أقدر أحول ولا أسحب,account_blocked
+ممكن الفلوس راحت لواحد يعني غلط,wrong_transfer
+أبغى أقول دفعت مرة ياخي وانحسبت مرتين,duplicate_transaction
+الصراف وقف بالنص,atm_issue
+ياخي طلبت سحب ومب ترى عطاني شي,atm_issue
+حولت إيجار البيت غلط,wrong_transfer
+في عمليتين نفس بعض بالكشف,duplicate_transaction
+جاني إشعار من جهاز مو جهازي,suspicious_activity
+ابغى ألغي ياخي البطاقة لأنها ضاعت,lost_card
+أبي أفتح الحساب بسرعة,account_blocked
+أحد ساحب من حسابي وأنا حتى ما استخدمت البطاقة,fraud
+ممكن خصموا ضعف المبلغ,duplicate_transaction
+نزلت ياخي مبالغ من الحساب وأنا ما علمت,fraud
+وقف الدفع من البطاقة فجأة,card_not_working
+مدري بس وصلني رمز مدري تحقق غلط,suspicious_activity
+فيه محاولة دخول مشبوهة على حسابي,suspicious_activity
+جاني خصمين على نفس الشراء,duplicate_transaction
+مدري بس حولت إيجار البيت غلط,wrong_transfer
+ما طلع الكاش بس انخصم,atm_issue
+الصراف خربان,atm_issue
+الله يعافيك حولت الفلوس بالغلط,wrong_transfer
+ياخي التحويل راح لشخص ثاني,wrong_transfer
+الشريحة ترى فيها مشكلة بالبطاقة,card_not_working
+كيف ارجع تحويل غلط,wrong_transfer
+ما يمديني أدفع بالبطاقة,card_not_working
+ياخي بطاقتي مو موجودة معي,lost_card
+سقطت مني البطاقة بالشارع,lost_card
+وصلني رمز تحقق بدون قصد,suspicious_activity
+كل صراحه ما أمرر البطاقة يرفض,card_not_working
+الماكينة فيها مشكلة وخصمت مرتين,duplicate_transaction
+دفعت مرة بس انخصم مرتين,duplicate_transaction
+ابي ألغي البطاقة لأنها ضاعت,lost_card
+أبغى أقول أحد ترى يحاول يدخل الحساب,suspicious_activity
+بطاقتي معلقة,card_not_working
+عكست رقم الحساب بالتحويل,wrong_transfer
+بطاقتي اختفت فجأة,lost_card
+البطاقة تترفض بكل مكان,card_not_working
+حولت لشخص غلط,wrong_transfer
+أحد يحاول يفتح الحساب,suspicious_activity
+الحساب انقفل بعد محاولات دخول,account_blocked
+أحتاج بطاقة بدل التالفة,card_not_working
+لو سمحت كيف أرجع ترى تحويل غلط,wrong_transfer
+يا جماعة في خطأ بالخصم عندكم,duplicate_transaction
+أحتاج بطاقة بدل التالفة,card_not_working
+ياخي مدري كيف حولت للحساب الغلط,wrong_transfer
+يا جماعة فيه خصمين على نفس الشغلة,duplicate_transaction
+أبغى أقول الصراف الآلي خصم علي بالغلط,atm_issue
+أبي أسترجع التحويل,wrong_transfer
+ياخي جمدوا حسابي البنكي ومدري ليه,account_blocked
+ما تشتغل بطاقتي برا السعوديه,card_not_working
+وش مشكلة البطاقة,card_not_working
+اسمع ابغى أسترجع التحويل,wrong_transfer
+الصراف عطاني مبلغ ناقص,atm_issue
+الصراف وقف بالنص,atm_issue
+لو سمحت نزل يعني المبلغ من حسابي البنكي والصراف ما صرف,atm_issue
+ياخي دفعت مرة ياخي وانحسبت مرتين,duplicate_transaction
+طلع خصمت الفاتورة مرتين,duplicate_transaction
+في عمليتين نفس بعض بالكشف,duplicate_transaction
+مو قادر استخدم حسابي,account_blocked
+يا جماعة أحد صراحة طلب تغيير الرقم السري,suspicious_activity
+أبغى أقول طلع عندي والله شراء غريب في كشف الحساب,fraud
+ممكن البطاقة ترى ما تشتغل أونلاين,card_not_working
+تكفون بطاقتي وقفت فجأة,card_not_working
+حسابي عنده تصرفات مو طبيعية,suspicious_activity
+وصلني رمز تحقق غلط,suspicious_activity
+أحتاج أوقف البطاقة والله مؤقت,lost_card
+ابي أسترجع الخصم المكرر,duplicate_transaction
+بطاقتي يعني البنكية مو معي ومدري وين راحت,lost_card
+أخاف حسابي مخترق,suspicious_activity
+مو قادر استخدم حسابي البنكي,account_blocked
+طلع عندي شراء والله غريب في كشف الحساب,fraud
+اسمع ابغى أسترجع الخصم المكرر,duplicate_transaction
+ما تشتغل بطاقتي برا السعودية,card_not_working
+أحد غير بيانات الحساب,suspicious_activity
+جاني تنبيه تسجيل دخول مو أنا,suspicious_activity
+الحساب ما يشتغل,account_blocked
+مب طلع الكاش بس انخصم,atm_issue
+يا جماعة العملية تكررت بحسابي البنكي,duplicate_transaction
+انسحب مني صراحة مرتين على نفس العملية,duplicate_transaction
+لو سمحت الحساب محجوب,account_blocked
+حولت لشخص غلط,wrong_transfer
+مدري بس طلع خصمين لنفس العملية,duplicate_transaction
+الصراف مدري خصم علي بالغلط,atm_issue
+يا جماعة انسحب من حسابي يعني وأنا ما شريت شي,fraud
+أحد طلب مدري تغيير الرقم السري,suspicious_activity
+أبغى أقول أحتاج أفك تجميد الحساب,account_blocked
+سرقوا ياخي شنطتي ومعها البطاقة,lost_card
+سكروا حسابي ومدري ترى ليه,account_blocked
+الصراف وقف بالنص,atm_issue
+مو أقدر أحول ولا أسحب,account_blocked
+ترى الماكينة مطلع خطأ,atm_issue
+الماكينة علقت,atm_issue
+حسابي عنده تصرفات مو طبيعية,suspicious_activity
+لو سمحت أوقفوا بطاقتي صراحة البنكية بسرعة,lost_card
+ما لقيت البطاقة بمحفظتي,lost_card
+محفظتي انسرقت يعني وفيها بطاقتي البنكية,lost_card
+في عمليات شراء أونلاين ما سويتها,fraud
+مب يقرأ البطاقة الجهاز,card_not_working
+مدري بس الجهاز علق وبعدها ياخي خصم مرتين,duplicate_transaction
+الصراف الآلي صراحة خصم علي غلط,atm_issue
+الجهاز خصم بدون مو يصرف,atm_issue
+ممكن أحد استخدم بطاقتي البنكية بدون إذني,fraud
+أبي ألحق التحويل قبل يوصل,wrong_transfer
+ترى دفعت مرة بس انخصم مرتين,duplicate_transaction
+بطاقتي انستخدمت بمكان مو أنا فيه,fraud
+احد طلب تغيير الرقم السري,suspicious_activity
+البطاقة مو موجودة معي,lost_card
+يا جماعة الفلوس راحت لواحد غلط,wrong_transfer
+البطاقة منتهية,card_not_working
+يا جماعة حولت لشخص غلط,wrong_transfer
+بطاقتي وقفت فجأة,card_not_working
+نسيت البطاقة بالمطعم,lost_card
+مو قادر استخدم حسابي البنكي,account_blocked
+محتاج والله بطاقة بدل التالفة,card_not_working
+مدري صراحة وش هالمعاملة اللي طالعة بالحساب,fraud
+ترى طلع لي الحساب موقوف,account_blocked
+فيه محاولة دخول غريبة على حسابي,suspicious_activity
+لو سمحت الحساب مو راضي ترى يفتح,account_blocked
+الحساب مقفل,account_blocked
+حولت غلط ترى لشخص مو أعرفه,wrong_transfer
+الله يعافيك ما أقدر أدخل حسابي البنكي,account_blocked
+لو سمحت ما يقرأ البطاقة الجهاز,card_not_working
+الله يعافيك كتبت رقم ترى غلط بالتحويل,wrong_transfer
+فيه جهاز ترى مو طبيعي داخل على حسابي,suspicious_activity
+جاني ترى إشعار من جهاز مو جهازي,suspicious_activity
+أبي ألغي البطاقة لأنها ضاعت,lost_card
+ما لقيت بطاقتي بمحفظتي,lost_card
+الحساب واضح يعني فيه شي غلط في سحوبات غريبة,fraud
+فيه أحد يحاول يسجل دخول,suspicious_activity
+كيف أرجع التحويل اللي بعثته غلط؟,wrong_transfer
+في عمليتين نفس بعض بالكشف,duplicate_transaction
+مب لقيت بطاقتي البنكية بمحفظتي,lost_card
+فيه محاولة دخول مدري مشبوهة على حسابي,suspicious_activity
+ليش انخصم مرتين,duplicate_transaction
+ما يخليني أدخل التطبيق,account_blocked
+طلع والله خصم بالحساب ما عندي تفسير له,fraud
+أحد سرق شنطتي والبطاقة فيها,lost_card
+حاس إن والله حسابي مهكر,suspicious_activity
+الماكينة ما والله طلع الفلوس,atm_issue
+البطاقة ما تقبل الدفع,card_not_working
+الفلوس راحت لحساب ياخي غلط,wrong_transfer
+طلع لي الحساب موقوف,account_blocked
+أحد يحاول يدخل حسابي البنكي,suspicious_activity
+الله يعافيك وش مشكلة البطاقة,card_not_working
+ضغطت تحويل بالغلط,wrong_transfer
+الله يعافيك ما طلع الكاش بس انخصم,atm_issue
+في عملية طالعة بالبطاقة مو أنا اللي مسويها,fraud
+محفظتي انسرقت وفيها البطاقة,lost_card
+كل مب استخدمت البطاقة ترفض,card_not_working
+أسكروا البطاقة بسرعة,lost_card
+الصراف مطلع خطأ,atm_issue
+الله يعافيك أحد يحاول والله يفتح حسابي,suspicious_activity
+يا جماعة الجهاز خصم يعني بدون ما يصرف,atm_issue
+جاني رمز تحقق وأنا ما سويت شي,suspicious_activity
+أحد ترى يحاول يدخل حسابي البنكي,suspicious_activity
+ترى الماكينة الآلي علق على العملية,atm_issue
+أخاف حسابي مخترق,suspicious_activity
+نزل من الحساب ضعف المبلغ المطلوب,duplicate_transaction
+ابغى والله أوقف بطاقتي البنكية مؤقت,lost_card
+الصراف ما اشتغل معي,atm_issue
+وقفوا حسابي ومدري ليه,account_blocked
+التحويل انرسل غلط,wrong_transfer
+طلع خصم من مدري دولة ثانية وأنا ما سافرت,fraud
+البطاقة ما تمر,card_not_working
+محتاج أوقف تحويل سويته,wrong_transfer
+البطاقة اختفت فجأة,lost_card
+ضاعت البطاقة وقلقان أحد يستخدمها,lost_card
+مدري كيف حولت للحساب الغلط,wrong_transfer
+الحساب مقفل وأنا مسافر,account_blocked
+كيف أرجع تحويل غلط,wrong_transfer
+في خطأ صراحة بالخصم عندكم,duplicate_transaction
+أبغى أقول ضيعت بطاقتي البنكية,lost_card
+الصراف عطاني مبلغ ناقص,atm_issue
+أحتاج أفك تجميد الحساب,account_blocked
+مدري بس أحد دخل التطبيق بحسابي,suspicious_activity
+ما مدري طلع الكاش بس انخصم,atm_issue
+وصلني ترى رمز تحقق بدون قصد,suspicious_activity
+عكست رقم الحساب بالتحويل,wrong_transfer
+وصلني كود وأنا ما طلبت شي,suspicious_activity
+ترى حاس إن حسابي يعني مهكر,suspicious_activity
+ممكن مو تشتغل بطاقتي برا السعوديه,card_not_working
+أجمدوا بطاقتي البنكية بسرعة,lost_card
+أرسلت الفلوس بالغلط,wrong_transfer
+الجهاز وقف وبعدين نزل المبلغ مرتين,duplicate_transaction
+تكفون نزلت مبالغ من حسابي وأنا مو علمت,fraud
+ما لقيت البطاقة بعد السوق,lost_card
+احد سرق شنطتي والبطاقة فيها,lost_card
+مدري والله وين حطيت البطاقة,lost_card
+الحساب مو راضي يفتح,account_blocked
+فيه أحد يحاول يسجل دخول,suspicious_activity
+في خطأ بالخصم والله عندكم,duplicate_transaction
+الحساب محجوب,account_blocked
+حسابي واضح فيه شي غلط في سحوبات غريبة,fraud
+الصراف رفض يرجع البطاقة,atm_issue
+خصموا ضعف المبلغ,duplicate_transaction
+ضاعت البطاقة وخايف أحد يستخدمها,lost_card
+ما يخليني أدخل التطبيق,account_blocked
+ليش حسابي مدري البنكي محظور,account_blocked
+فيه تكرار بالخصم,duplicate_transaction
+انسحب المبلغ مرتين غلط,duplicate_transaction
+ابي ألغي البطاقة لأنها ضاعت,lost_card
+اسمع دفعت مدري مرة ونزل المبلغ مرتين,duplicate_transaction
+لو سمحت سويت العملية مرة وحده بس,duplicate_transaction
+مو قادر استخدم حسابي,account_blocked
+اسمع البطاقة والله مو شغالة معي,card_not_working
+طلع نفس يعني الخصم مرتين,duplicate_transaction
+ما مدري يقرأ البطاقة الجهاز,card_not_working
+الصراف خصم علي بالغلط,atm_issue
+الماكينة مو اشتغل والله معي,atm_issue
+الحساب مو راضي يفتح,account_blocked
+أحد دخل صراحة التطبيق بحسابي,suspicious_activity
+البطاقة ما تشتغل عند الدفع,card_not_working
+أشوف نفس العملية مكررة في كشف الحساب,duplicate_transaction
+ياخي الجهاز خصم بدون مب يصرف,atm_issue
+الصراف وقف بالنص,atm_issue
+ممكن في تحويلات ترى طالعة من حسابي البنكي بدون علمي,fraud
+طلع لي الحساب موقوف,account_blocked
+وشلون تنخصم فلوس بدون مب يجيني رمز تحقق,fraud
+ابي أسترجع الخصم المكرر,duplicate_transaction
+الله يعافيك ما صراحة لقيت البطاقة بعد السوق,lost_card
+مو صراحة لقيت البطاقة بعد السوق,lost_card
+البطاقة ترفض العمليات,card_not_working
+أحد ياخي ساحب من حسابي البنكي وأنا حتى ما استخدمت البطاقة,fraud
+وش هالخصم اللي طلع فجأة بحسابي؟,fraud
+ابغى ألحق تحويل سويته قبل مو يوصل,wrong_transfer
+لو سمحت طلع خصمين لنفس العملية,duplicate_transaction
+لو سمحت وقف الدفع من البطاقة فجأة,card_not_working
+كل ما أمرر البطاقة يرفض,card_not_working
+الصراف ما طلع الفلوس,atm_issue
+ضاعت البطاقة بالمجمع,lost_card
+تكفون وقفوا البطاقة,lost_card
+المبكينة علقت,atm_issue
+تكفون الصراف الآلي علق على العملية,atm_issue
+أرسلت الفلوس بالغلط,wrong_transfer
+ممكن الحساب مقفل وانا والله مسافر,account_blocked
+انسحب المبلغ مرتين بدون قصد,duplicate_transaction
+بطاقتي وقفت فجأة,card_not_working
+وش ترى سبب إيقاف الحساب,account_blocked
+سويت العملية ترى مرة وحده بس,duplicate_transaction
+اسمع انقفل حسابي البنكي والله وما أعرف السبب,account_blocked
+مو لقيت البطاقة بعد السوق,lost_card
+حسابي البنكي انقفل بعد محاولات دخول,account_blocked
+عكست رقم يعني الحساب بالتحويل,wrong_transfer
+اختفت بطاقتي بالمجمع,lost_card
+انخصم من حسابي وأنا ما شريت شي,fraud
+بطاقتي مو راضية تشتغل,card_not_working
+يا جماعة أحتاج بطاقة بدل التالفة,card_not_working
+أبغى أقول الماكينة سحب البطاقة,atm_issue
+الفلوس راحت لحساب غلط,wrong_transfer
+سحبت وما نزل الكاش,atm_issue
+انسحب المبلغ صراحة والصراف ما صرف,atm_issue
+حولت المبلغ بالخطأ,wrong_transfer
+التحويل راح لشخص ثاني,wrong_transfer
+حاس إن حسابي مهكر,suspicious_activity
+اسمع في رسالة يعني تقول تم تسجيل الدخول وأنا لا,suspicious_activity
+أبغى أقول الصراف مطلع خطأ,atm_issue
+سحبت ومو نزل الكاش,atm_issue
+ممكن ما يخليني ياخي أدخل التطبيق,account_blocked
+المبلغ انسحب مرتين من حسابي,duplicate_transaction
+كتبت رقم غلط بالتحويل,wrong_transfer
+سويت العملية مرة وحده بس,duplicate_transaction
+تكفون احتاج أفك تجميد الحساب,account_blocked
+حولت المبلغ بالخطأ,wrong_transfer
+حسابي يعني انقفل بعد محاولات دخول,account_blocked
+في دخول مو طبيعي على حسابي البنكي,suspicious_activity
+وشلون ينسحب مرتين على نفس الطلب,duplicate_transaction
+لو سمحت البطاقة مو شغالة,card_not_working
+انعلقت بطاقتي بالصراف,atm_issue
+في خصم غريب مو فاهمه,fraud
+التحويل راح مدري لشخص ثاني,wrong_transfer
+البطاقة مو شغالة,card_not_working
+خصموا ضعف المبلغ,duplicate_transaction
+مو ياخي قادر استخدم الحساب,account_blocked
+البطاقة مو موجودة معي,lost_card
+لو سمحت ابغى أفتح الحساب بسرعة,account_blocked
+محفظتي صراحة انسرقت وفيها بطاقتي,lost_card
+مدري بس الجهاز خصم بدون مب يصرف,atm_issue
+ترى البطاقة ترفض العمليات,card_not_working
+مدري بس مدري وش هالمعاملة اللي طالعة بحسابي البنكي,fraud
+أحد دخل التطبيق بحسابي,suspicious_activity
+بطاقتي خربانة,card_not_working
+طلع خصم من دولة ثانية وأنا مو سافرت,fraud
+في رسالة تقول تم تسجيل الدخول وأنا لا,suspicious_activity
+التحويل انرسل بالغلط,wrong_transfer
+طلع نفس الخصم مرتين,duplicate_transaction
+سرقوا شنطتي ومعها البطاقة,lost_card
+ترى ضغطت تحويل بدون قصد,wrong_transfer
+التحويل راح لشخص ثاني,wrong_transfer
+مدري وين حطيت البطاقة,lost_card
+دفعت مرة بس انخصم مرتين,duplicate_transaction
+فيه شي مو طبيعي بحسابي البنكي,fraud
+الماكينة أكل البطاقة,atm_issue
+الحساب مقفل وأنا مسافر,account_blocked
+بطاقتي والله البنكية مو موجودة معي,lost_card
+أحد داخل على حسابي ويسحب,fraud
+تكفون البطاقة خربانة,card_not_working
+في خصم غريب مو فاهمه,fraud
+العملية تكررت بحسابي,duplicate_transaction
+أحد يحاول يدخل الحساب,suspicious_activity
+مو قادر والله أدفع بالبطاقة,card_not_working
+طلع مدري خصم بحسابي ما عندي تفسير له,fraud
+ياخي مو يقرأ البطاقة الجهاز,card_not_working
+الجهاز وقف وبعدين نزل المبلغ مرتين,duplicate_transaction
+الله يعافيك البطاقة تترفض بكل مكان,card_not_working
+الله يعافيك الفلوس راحت لحساب غلط,wrong_transfer
+أبي أسترجع التحويل,wrong_transfer
+انسحب المبلغ مدري مرتين غلط,duplicate_transaction
+فيه محاولة دخول مو طبيعية على حسابي,suspicious_activity
+البطاقة مو تشتغل عند الدفع,card_not_working
+رصيدي ينزل شوي مدري شوي وأنا ما سويت شي,fraud
+مدري وش هالمعاملة اللي طالعة بحسابي,fraud
+البطاقة مو شغالة,card_not_working
+فيه تكرار بالخصم,duplicate_transaction
+تكفون ابغى أفك تجميد الحساب,account_blocked
+الله يعافيك وش مشكلة البطاقة,card_not_working
+الله يعافيك مو قادر أدخل الحساب,account_blocked
+الصراف مطلع خطأ,atm_issue
+انخصمت مني مبالغ مو أعرف عنها شي,fraud
+أحد استخدم بطاقتي بدون إذني,fraud
+في مدري نشاط غريب بالحساب,suspicious_activity
+ترى الفلوس راحت لواحد غلط,wrong_transfer
+ابغى ألحق التحويل قبل يوصل,wrong_transfer
+جاني خصمين على نفس الشراء,duplicate_transaction
+أرسلت الفلوس بدون قصد,wrong_transfer
+ما لقيت يعني بطاقتي بمحفظتي,lost_card
+الماكينة ما صرف لي,atm_issue
+جاني إشعار من جهاز مو جهازي,suspicious_activity
+البطاقه ما تقبل الدفع,card_not_working
+البطاقة والله مو تشتغل أونلاين,card_not_working
+الماكينه مو صرف صراحة لي,atm_issue
+مدري وين حطيت صراحة البطاقة,lost_card
+الحساب مقفل وأنا مسافر,account_blocked
+اسمع الحساب مو راضي يفتح,account_blocked
+البطاقة البنكية ضاعت مدري مني,lost_card
+أحتاج بطاقة بدل التالفة,card_not_working
+الموكينة صراحة خربانة وخصمت مرتين,duplicate_transaction
+خايف حسابي اتاختر من أحد,suspicious_activity
+الحساب اتقفل بدون سبب,account_blocked
+نزل المبلغ والماكينه مو صرف,atm_issue
+حولت إيجار البيت ياخي غلط,wrong_transfer
+الشريحة خربانة بالبطاقة,card_not_working
+ضاعت البطاقة وخايف أحد يستخدمها,lost_card
+أحتاج أفك تجميد صراحة الحساب,account_blocked
+في شي صراحة مو طبيعي بحسابي البنكي البنكي,suspicious_activity
+مدري بس نزلت مبالغ من الحساب وأنا مو علمت,fraud
+فيه خصمين على نفس الشغلة,duplicate_transaction
+التحويل انرسل بالغلط,wrong_transfer
+انسحب المبلغ مرتين صراحه بالغلط,duplicate_transaction
+محتاج أجمد البطاقة مدري الحين,lost_card
+انخصمت الفاتوره مرتين,duplicate_transaction
+الصراف صراحة مو اشتغل معي,atm_issue
+البطاقة ترفض العمليات,card_not_working
+مدري وين حطيت البطاقة,lost_card
+احد داخل على الحساب ويسحب,fraud
+أبي أوقف البطاقة الحين,lost_card
+ممكن بطاقتي فيها مشكلة,card_not_working
+ليش حسابي محظور,account_blocked
+الصراف الآلي صراحة ما طلع الفلوس,atm_issue
+بطاقتي صراحة مو معي ومدري وين راحت,lost_card
+الصراف الآلي خربان,atm_issue
+أحد طلب تغيير الرقم السري,suspicious_activity
+في عمليتين نفس بعض بالكشف,duplicate_transaction
+وش مشكلة البطاقة,card_not_working
+تكفون دفعت مرة ونزل المبلغ مرتين,duplicate_transaction
+مدري بس أشوف نفس العملية مكررة في كشف الحساب,duplicate_transaction
+يا جماعة جاني إشعار مدري من جهاز مو جهازي,suspicious_activity
+مدري بس مدري وش هالمعاملة اللي طالعة بحسابي البنكي,fraud
+في نشاط غريب بحسابي,suspicious_activity
+جاني رمز ترى تحقق وأنا ما سويت شي,suspicious_activity
+تكفون أسكروا بطاقتي البنكية بسرعة,lost_card
+أبغى أقول مدري ترى وش هالنشاط الغريب بالحساب,suspicious_activity
+البطاقة تترفض بكل مكان,card_not_working
+أحد داخل على حسابي ويسحب,fraud
+جاني خصمين على نفس الشراء,duplicate_transaction
+أحد يحاول يدخل حسابي,suspicious_activity
+ليش حسابي البنكي محظور,account_blocked
+يا جماعة الماكينة ما يشتغل صح,atm_issue
+الله يعافيك أبي ألحق التحويل والله قبل يوصل,wrong_transfer
+مب يقرأ البطاقة الجهاز,card_not_working
+كيف أرجع تحويل غلط,wrong_transfer
+الحساب مب يشتغل,account_blocked
+أحد يعني يحاول يفتح حسابي البنكي,suspicious_activity
+ممكن مو أقدر أدخل على حسابي,account_blocked
+ابغى بطاقة بدل التالفة,card_not_working
+ياخي انسحب المبلغ مرتين بدون قصد,duplicate_transaction
+نفس العملية طلعت مرتين بحسابي البنكي,duplicate_transaction
+مبكينة الصراف فيها مشكلة,atm_issue
+اسمع فيه تكرار بالخصم,duplicate_transaction
+ضيعت بطاقتي البنكية,lost_card
+ياخي بطاقتي مو موجودة معي,lost_card
+الله يعافيك في شي مو طبيعي بحسابي البنكي,suspicious_activity
+تكفون الحساب مقفل وانا مسافر,account_blocked
+احد طلب ياخي تغيير الرقم السري,suspicious_activity
+ترى جاني إشعار من جهاز مو جهازي,suspicious_activity
+الصراف الآلي أكل البطاقة,atm_issue
+دفعت مرة وانحسبت مرتين,duplicate_transaction
+ضغطت تحويل بالغلط,wrong_transfer
+انسحب المبلغ مرتين صراحه بالغلط,duplicate_transaction
+في خطأ بالخصم عندكم,duplicate_transaction
+نزل المبلغ من حسابي والصراف مو صرف,atm_issue
+الفلوس راحت لواحد غلط,wrong_transfer
+جاني تنبيه تسجيل صراحة دخول مو أنا,suspicious_activity
+كتبت رقم غلط بالتحويل,wrong_transfer
+الله يعافيك طلع ترى خصم المبلغ والصراف ما صرف,atm_issue
+أحد سرق شنطتي والبطاقة فيها,lost_card
+فيه تكرار بالخصم,duplicate_transaction
+اسمع بطاقتي مو معي ومدري وين راحت,lost_card
+ممكن كيف أرجع تحويل غلط,wrong_transfer
+حولت إيجار مدري البيت غلط,wrong_transfer
+ممكن الماكينة رفض يرجع البطاقة,atm_issue
+ترى ابي ألغي البطاقة لأنها راحت,lost_card
+ياخي طلع والله خصم من دولة ثانية وأنا مو سافرت,fraud
+تكفون جاني إشعار خصم يعني وأنا نايم,fraud
+مدري بس في رسالة تقول تم تسجيل الدخول وأنا لا,suspicious_activity
+نفس العملية طلعت مرتين بحسابي,duplicate_transaction
+مدري بس أرسلت الفلوس غلط,wrong_transfer
+بطاقتي ضاعت,lost_card
+الله يعافيك سويت العملية مرة وحده بس,duplicate_transaction
+فيه تكرار بالخصم,duplicate_transaction
+المبلغ انسحب مرتين من حسابي البنكي,duplicate_transaction
+مو قادر أوصل لحسابي,account_blocked
+ترى الحساب مقفل وأنا مسافر,account_blocked
+فجأة البطاقة وقفت ياخي بدون سبب,card_not_working
+عكست رقم الحساب مدري بالتحويل,wrong_transfer
+البطاقة ترفض العمليات,card_not_working
+مدري كيف حولت للحساب الغلط,wrong_transfer
+ضاعت بطاقتي بالمجمع,lost_card
+أبغى أقول البطاقة مو شغالة,card_not_working
+أشوف نفس العملية مكررة في كشف الحساب,duplicate_transaction
+سحبت وما نزل الكاش,atm_issue
+ليش طلع خصم مرتين,duplicate_transaction
+ابغى أفك تجميد الحساب,account_blocked
+يا جماعة البطاقة مفقودة,lost_card
+أبي أفتح الحساب بسرعة,account_blocked
+اسمع كل مو أمرر البطاقة يرفض,card_not_working
+أبغى أقول سحبت ومب نزل الكاش,atm_issue
+البطاقة ما تشتغل أونلاين,card_not_working
+ممكن عكست الأرقام في رقم الحساب وحولت غلط,wrong_transfer
+جاني تنبيه تسجيل دخول مو أنا,suspicious_activity
+حولت المبلغ بالخطأ,wrong_transfer
+طلع نفس الخصم مرتين,duplicate_transaction
+الله يعافيك في عمليات شراء أونلاين ما سويتها,fraud
+الصراف رفض يرجع البطاقة,atm_issue
+الصراف الآلي علق على العملية,atm_issue
+وصلني كود تحقق وأنا مو طلبته,suspicious_activity
+خصموا ضعف المبلغ,duplicate_transaction
+مدري وش ياخي هالمعاملة اللي طالعة بحسابي,fraud
+بطاقتي البنكية معلقة,card_not_working
+ياخي أرسلت المبلغ للشخص الخطأ,wrong_transfer
+ياخي في ترى عملية بالبطاقة وأنا مو اللي سواها,fraud
+ابغى مدري أفك تجميد الحساب,account_blocked
+انسرقت فلوس من حسابي بدون سبب,fraud
+مدري بس أرسلت المبلغ للشخص صراحة الخطأ,wrong_transfer
+في تحويل خاطئ بحسابي,wrong_transfer
+ترى قاعد ترى ينسحب من حسابي وأنا ما استخدمت البطاقة,fraud
+وشلون تنخصم فلوس بدون ما يجيني رمز تحقق,fraud
+البطاقة ما تمر,card_not_working
+ما يقرأ البطاقة الجهاز,card_not_working
+ترى ماكينة الصراف الآلي مو شغالة,atm_issue
+أبي والله أوقف البطاقة الحين,lost_card
+عكست الأرقام في ياخي رقم الحساب وحولت غلط,wrong_transfer
+مو لقيت البطاقة بعد السوق,lost_card
+مب يعني أقدر أدخل الحساب,account_blocked
+ياخي الحساب مو راضي يفتح,account_blocked
+كل مب أمرر البطاقه يرفضها الجهاز,card_not_working
+ليش حسابي محظور,account_blocked
+وش سبب إيقاف الحساب,account_blocked
+الصراف مطلع خطا,atm_issue
+مدري وش هالنشاط والله الغريب بحسابي البنكي,suspicious_activity
+يا جماعة كل ما أمرر والله البطاقة يرفض,card_not_working
+يا جماعة ضغطت تحويل بدون قصد,wrong_transfer
+أحد غير بيانات الحساب,suspicious_activity
+ياخي محفظتي انسرقت وفيها بطاقتي,lost_card
+انسحب مني مرتين على نفس العملية,duplicate_transaction
+محتاج أفك تجميد الحساب,account_blocked
+أحد غير بيانات الحساب,suspicious_activity
+مو قادر استخدم الحساب,account_blocked
+أحتاج بطاقة بدل ياخي التالفة,card_not_working
+ياخي الماكينة خصم صراحة علي غلط,atm_issue
+الصراف خصم علي غلط,atm_issue
+ترى حولت ايجار البيت غلط,wrong_transfer
+ماكينة الماكينة خربانة,atm_issue
+بطاقتي البنكية معلقة,card_not_working
+أبغى أقول البطاقة مو موجودة والله معي,lost_card
+نسيت البطاقة بالمطعم,lost_card
+وشلون تنخصم فلوس بدون ما يجيني رمز تحقق,fraud
+ابغى أفتح الحساب بسرعة,account_blocked
+طلبت سحب وما عطاني شي,atm_issue
+البطاقة مفقودة,lost_card
+أبي ألحق التحويل قبل يوصل,wrong_transfer
+الجهاز خصم بدون مب يصرف,atm_issue
+وشلون ينسحب مرتين على نفس الطلب,duplicate_transaction
+طلع عندي شراء ياخي مشبوه في كشف الحساب,fraud
+مدري وين حطيت البطاقة,lost_card
+سحبت وما نزل الكاش,atm_issue
+تكفون سكروا بطاقتي,lost_card
+الصراف عطاني مبلغ ناقص,atm_issue
+سويت العملية مرة وحده بس,duplicate_transaction
+ترى حولت الفلوس بالغلط,wrong_transfer
+كيف أرجع التحويل ترى اللي بعثته غلط؟,wrong_transfer
+فيه أحد يحاول يسجل دخول,suspicious_activity
+فيه مدري محاولات غير مصرح فيها على حسابي,suspicious_activity
+ماكينة الماكينة خربانة,atm_issue
+في حوالات طالعة من الحساب وأنا مب دريت,fraud
+البطاقة ترفض العمليات,card_not_working
+أحتاج أفك تجميد الحساب,account_blocked
+مدري وين حطيت البطاقة,lost_card
+الله يعافيك مب لقيت بطاقتي,lost_card
+كل ما أمرر يعني البطاقة يرفض,card_not_working
+ممكن نزلت مبالغ من حسابي البنكي وأنا مو علمت,fraud
+محفظتي انسرقت وفيها بطاقتي,lost_card
+كل ما استخدمت البطاقة ترفض,card_not_working
+وش هالخصم اللي طلع فجاة بحسابي؟,fraud
+فيه خصمين على نفس الشغلة,duplicate_transaction
+مو مدري قادر أوصل لحسابي البنكي,account_blocked
+وشلون ينسحب يعني مرتين على نفس الطلب,duplicate_transaction
+أبغى أقول ابغى ياخي بطاقة بدل التالفة,card_not_working
+ياخي الماكينة وقف بالنص,atm_issue
+في تحويل خاطئ بحسابي,wrong_transfer
+أرسلت المبلغ للشخص الخطأ,wrong_transfer
+الشريحة فيها مشكلة بالبطاقة,card_not_working
+طلع عندي شراء مشبوه في كشف الحساب,fraud
+الصراف خربان,atm_issue
+وقفوا حسابي ومدري ليه,account_blocked
+ماكينة الصراف خربانة,atm_issue
+الحساب محجوب,account_blocked
+في والله دخول مو طبيعي على حسابي,suspicious_activity
+كتبت رقم صراحة الحساب غلط وراح التحويل,wrong_transfer
+في عمليتين نفس بعض بالكشف,duplicate_transaction
+الصراف رفض يرجع البطاقة,atm_issue
+راح من حسابي مبلغ وأنا ما سويت شي,fraud
+ترى مبكينة الصراف مو شغالة,atm_issue
+جاني والله إشعار من جهاز مو جهازي,suspicious_activity
+أبغى أقول البطاقة تترفض بكل مكان,card_not_working
+رصيدي ينزل شوي شوي وانا ما سويت شي,fraud
+حولت بدون والله قصد لشخص مو أعرفه,wrong_transfer
+البطاقة ترفض العمليات,card_not_working
+الله يعافيك جاني تنبيه تسجيل دخول مو أنا,suspicious_activity
+طلع خصم من دوله ثانية وأنا مو سافرت,fraud
+الماكينة مو طلع الفلوس,atm_issue
+الماكينة أكل البطاقة,atm_issue
+البطاقة ما تمر,card_not_working
+ضاعت البطاقة وقلقان أحد يستخدمها,lost_card
+ليش انسحب مرتين,duplicate_transaction
+كل مب ياخي أمرر البطاقة يرفض,card_not_working
+الحساب مقفل,account_blocked
+كل مب أمرر البطاقة يرفضها الجهاز,card_not_working
+الحساب توقف فجأة,account_blocked
+في عمليات شراء والله أونلاين ما سويتها,fraud
+حولت إيجار البيت غلط,wrong_transfer
+أبي ألحق التحويل ياخي قبل يوصل,wrong_transfer
+لو سمحت مدري صراحة وين حطيت البطاقة,lost_card
+الحساب يقول موقوف وأنا ما أعرف ليش,account_blocked
+حولت المبلغ بالخطأ,wrong_transfer
+أبغى أقول وش هالخصم اللي طلع فجأة بحسابي؟,fraud
+حولت غلط لشخص ثاني,wrong_transfer
+سويت العملية مرة وحده بس,duplicate_transaction
+البطاقة مو شغالة,card_not_working
+مدري بس الحساب محجوب,account_blocked
+في صراحة تحويل خاطئ بالحساب,wrong_transfer
+محتاج بطاقة والله بدل التالفة,card_not_working
+اختفت البطاقة ترى وخايف أحد يستخدمها,lost_card
+مدري بس كل ما أمرر البطاقة يرفض,card_not_working
+ياخي الحساب محجوب,account_blocked
+أحد ساحب من حسابي البنكي وأنا حتى مو استخدمت البطاقة,fraud
+ترى مب أقدر أدخل على حسابي,account_blocked
+جاني إشعار خصم وانا نايم,fraud
+أبغى أقول فيه محاولة دخول غريبة على حسابي,suspicious_activity
+حولت على آيبان غلط,wrong_transfer
+البطاقة مو شغالة معي,card_not_working
+أحد طلب تغيير الرقم السري,suspicious_activity
+مدري وش هالمعاملة اللي طالعة بحسابي,fraud
+ياخي ابغى ألغي البطاقه لأنها ضاعت,lost_card
+في شي مو طبيعي بحسابي البنكي,suspicious_activity
+كيف أرجع تحويل غلط,wrong_transfer
+الحساب مقفل,account_blocked
+لو سمحت البطاقة مفقودة,lost_card
+خصموا ضعف المبلغ,duplicate_transaction
+طلع خصمين لنفس العملية,duplicate_transaction
+طلع ياخي خصم من دولة ثانية وأنا مب سافرت,fraud
+انعلقت بطاقتي بالصراف,atm_issue
+مدري بس الجهاز علق وبعدها خصم مرتين,duplicate_transaction
+تكفون البطاقة مفقودة,lost_card
+في عمليتين نفس بعض بالكشف,duplicate_transaction
+كيف أرجع تحويل غلط,wrong_transfer
+مدري بس استخدموا بطاقتي البنكية بمكان مو موجود فيه,fraud
+ما يمديني أحول ولا أسحب,account_blocked
+الصراف مطلع خطأ,atm_issue
+الصراف أكل البطاقة,atm_issue
+أبي ألحق التحويل قبل يوصل,wrong_transfer
+جاني ترى إشعار من جهاز مو جهازي,suspicious_activity
+في رسالة ياخي تقول تم تسجيل الدخول وأنا لا,suspicious_activity
+وش سبب إيقاف الحساب,account_blocked
+العملية تكررت بحسابي البنكي,duplicate_transaction
+طلع عندي والله شراء غريب في كشف الحساب,fraud
+فيه أحد يحاول يسجل دخول,suspicious_activity
+التحويل راح لشخص والله ثاني,wrong_transfer
+الحساب اتقفل بدون سبب,account_blocked
+فيه جهاز مشبوه داخل على الحساب,suspicious_activity
+طلع خصم من دولة ثانية وأنا ما سافرت,fraud
+في رسالة تقول تم تسجيل الدخول وأنا لا,suspicious_activity
+أحتاج أوقف تحويل ياخي سويته,wrong_transfer
+البطاقة ترى مو شغالة معي,card_not_working
+ممكن كل مب استخدمت البطاقة ترفض,card_not_working
+أحد ساحب من حسابي البنكي وأنا حتى ما استخدمت البطاقة,fraud
+في خطأ بالخصم عندكم,duplicate_transaction
+مدري وين حطيت البطاقة,lost_card
+أخاف حسابي البنكي مخترق,suspicious_activity
+في حوالات طالعة من الحساب وأنا مب دريت,fraud
+لو سمحت وش سبب إيقاف الحساب,account_blocked
+الحساب ما يشتغل,account_blocked
+تكفون مدري وش هالمعاملة اللي طالعة بالحساب,fraud
+وصلني كود وأنا مب طلبت شي,suspicious_activity
+انخصمت الفاتورة مرتين,duplicate_transaction
+لو سمحت أحد والله يحاول يدخل حسابي,suspicious_activity
+نزلت مبالغ من حسابي وأنا ما علمت,fraud
+ياخي كل مب أمرر البطاقة يرفضها الجهاز,card_not_working
+ليش طلع خصم مرتين,duplicate_transaction
+الصراف وقف بالنص,atm_issue
+اسمع مدري كيف حولت للحساب الغلط,wrong_transfer
+موكينة الصراف مو ترى شغالة,atm_issue
+ترى طلبت سحب والله ومب عطاني شي,atm_issue
+في عمليات شراء أونلاين ما سويتها,fraud
+ليش نزل مرتين,duplicate_transaction
+ممكن الماكينة مطلع خطا,atm_issue
+ياخي جاني رمز تحقق وأنا ما سويت شي,suspicious_activity
+اسمع وقف الدفع من البطاقة فجأة,card_not_working
+نسيت بطاقتي البنكية بالمجمع وما رجعت لقيتها,lost_card
+لو سمحت بطاقتي مو معي ومدري وين راحت,lost_card
+أبغى أقول جاني إشعار من جهاز مو جهازي,suspicious_activity
+أبي صراحة ألغي البطاقة لأنها اختفت,lost_card
+ترى فيه شي مو يعني طبيعي بحسابي البنكي,fraud
+ما يخليني أدخل التطبيق,account_blocked
+رصيدي ينزل شوي شوي وأنا ما سويت شي,fraud
+يا جماعة ضاعت بطاقتي بالمجمع,lost_card
+في تحويلات طالعة من حسابي البنكي بدون علمي,fraud
+البطاقة ما تشتغل أونلاين,card_not_working
+حولت إيجار البيت غلط,wrong_transfer
+وقف الدفع من البطاقة فجأة,card_not_working
+الماكينة وقف وسط العملية,atm_issue
+الحساب موقوف ترى ومب أقدر أستخدمه,account_blocked
+مدري بس في تحويل خاطئ بحسابي,wrong_transfer
+حسابي مجمد,account_blocked
+مب يقرأ البطاقة يعني الجهاز,card_not_working
+في مبالغ مدري قاعدة تنسحب من حسابي البنكي شوي شوي,fraud
+كيف أرجع تحويل غلط,wrong_transfer
+وش مشكلة البطاقة,card_not_working
+ضاعت البطاقة بالمجمع,lost_card
+نزلت الفاتورة مرتين,duplicate_transaction
+وش مشكلة البطاقة,card_not_working
+في رسالة تقول تم تسجيل الدخول وأنا لا,suspicious_activity
+البطاقة مو صراحة معي ومدري وين راحت,lost_card
+أبغى أقول الماكينة فيها مشكلة وخصمت مرتين,duplicate_transaction
+ضغطت تحويل بالغلط,wrong_transfer
+تكفون وقفوا البطاقة,lost_card
+البطاقة ياخي طاحت مني بالشارع,lost_card
+كيف أرجع تحويل غلط,wrong_transfer
